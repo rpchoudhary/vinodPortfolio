@@ -1,0 +1,27 @@
+export const siteConfig = {
+  name: "Vinod Yadav - Senior Web & Backend Developer",
+  description:
+    "Experienced PHP, WordPress & Laravel Developer with 6+ years of expertise in web development, e-commerce solutions, and custom integrations. Specializing in Laravel, WordPress, WooCommerce, and modern web technologies.",
+  url: "https://rpchoudhary.dev",
+  ogImage: "https://.dev/og-image.jpg",
+  keywords: [
+    "PHP Developer",
+    "Laravel Developer",
+    "WordPress Developer",
+    "WooCommerce Developer",
+    "Full Stack Developer",
+    "Web Developer",
+    "Vinod Yadav",
+    "Pakistan Developer",
+    "Lahore Developer",
+    "Custom WordPress Themes",
+    "Laravel Applications",
+    "E-commerce Development",
+    "API Integration",
+    "MySQL Database",
+    "JavaScript",
+    "HTML/CSS",
+    "Responsive Design",
+    "Web Performance Optimization",
+  ],
+}
